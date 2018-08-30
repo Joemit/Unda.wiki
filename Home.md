@@ -1,0 +1,1 @@
+This is a wiki for the VideoSocial project, a project which allows people to view and share video with their friends.
