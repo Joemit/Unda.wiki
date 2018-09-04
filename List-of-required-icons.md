@@ -1,0 +1,6 @@
+ - Heart
+ - Up yours emoji for hate
+ - Close
+ - Signup
+ - Login
+ - Time created
