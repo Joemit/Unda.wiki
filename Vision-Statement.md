@@ -16,7 +16,13 @@ The problems that we shall address in our project is the lack of a truly social 
 
 
 
-4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
+4. Scope/initial requirements: The main goal of our project is to create a website that allows people to upload videos representing their lives in order to share it with other people on the website. Other people are able to leave an anonymous upvote or downvote, expressing their like or dislike for the video. They are also able to leave comments on a video to articulate their feelings, which will be posted under their own personal profile. The main purpose of this website is to create an environment where a younger audience feels comfortable sharing their own experiences with their friends.
+### Initial Requirements
+* Basic website structure
+* Video hosting capabilities
+* Customisable personal profiles
+* Upvote/Downvote system for videos
+* Comments system for videos
 
 
 
